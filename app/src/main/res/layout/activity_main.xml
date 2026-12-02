@@ -1,0 +1,32 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:fillViewport="true"
+    android:background="@drawable/bg_space">
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical"
+        android:padding="20dp">
+        <TextView android:id="@+id/tvTitle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="SPACE SHOOTER"
+            android:textSize="32sp" android:textColor="#75DED7"
+            android:layout_marginBottom="16dp"/>
+        <ImageView android:id="@+id/ivShip" android:layout_width="match_parent"
+            android:layout_height="200dp" android:src="@drawable/player_ship"
+            android:scaleType="fitCenter" android:contentDescription="Phi thuyền người chơi"/>
+        <TextView android:id="@+id/tvRules" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Kéo phi thuyền sang trái hoặc phải. Bấm BẮN để phá 10 vật thể. Va chạm hoặc để lọt vật thể: mất 1 mạng. Bạn có 3 mạng."
+            android:textSize="18sp" android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+        <Button android:id="@+id/btnPlay" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:backgroundTint="#27A5A3" android:textColor="#071124"
+            android:text="Bắt đầu chơi" android:layout_marginTop="12dp"/>
+        <Button android:id="@+id/btnGuide" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:backgroundTint="#27A5A3" android:text="HƯỚNG DẪN"/>
+        <Button android:id="@+id/btnNotify" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:backgroundTint="#27A5A3" android:textColor="#071124"
+            android:text="Bật thông báo kết quả" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>
+
